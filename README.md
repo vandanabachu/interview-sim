@@ -1,4 +1,4 @@
-# Interview Coach
+# interview-sim
 
 A local interview simulator for technical interviews. It runs fully offline on your own
 machine with a local model through [Ollama](https://ollama.com): no API keys, nothing sent
@@ -25,8 +25,8 @@ ollama pull qwen3:8b
 ```
 
 ```bash
-git clone <this repo> interview-coach
-cd interview-coach
+git clone https://github.com/vandanabachu/interview-sim.git
+cd interview-sim
 python3 coach.py
 ```
 

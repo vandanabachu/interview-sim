@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Local interview coach and interview simulator.
+interview-sim: a local interview simulator and coach.
 
 Uses a local LLM through Ollama (http://localhost:11434). Answers are grounded in your
 own markdown notes when you add them (prep/, notes/, profile.md), otherwise in a
@@ -1234,7 +1234,7 @@ def stats(sections):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Local interview coach")
+    ap = argparse.ArgumentParser(description="interview-sim: local interview simulator")
     ap.add_argument("mode", nargs="?", choices=["quiz", "ask", "candidate", "live", "stats"])
     ap.add_argument("--role", metavar="ROLE",
                     help="target job: a preset (" + ", ".join(ROLES) + ") or a job "
@@ -1267,7 +1267,7 @@ def main():
     llm.check()
 
     if not mode:
-        print(bold("Interview coach") + dim(f"  ({len(sections)} sections loaded)"))
+        print(bold("interview-sim") + dim(f"  ({len(sections)} sections loaded)"))
         print("  1. Quiz me (it interviews you and grades your answers)\n"
               "  2. I'm the interviewer (it answers as a strong candidate)\n"
               "  3. Live interview (it answers questions as you dictate them into a file)\n"

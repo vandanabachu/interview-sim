@@ -1,0 +1,18 @@
+# Personal material: never commit
+profile.md
+role.md
+questions.txt
+progress.json
+notes/*
+!notes/README.md
+prep/*
+!prep/README.md
+!prep/example-*.md
+*.pdf
+*.docx
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
